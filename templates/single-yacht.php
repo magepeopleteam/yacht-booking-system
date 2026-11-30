@@ -147,7 +147,7 @@ if ( $mageyabo_classes ) {
 
 			<h1 class="ybs-ys-title"><?php echo esc_html( get_the_title( $mageyabo_yacht_id ) ); ?></h1>
 
-			<?php if ( get_the_excerpt( $mageyabo_yacht_id ) ) : ?>
+			<?php if ( has_excerpt( $mageyabo_yacht_id ) ) : ?>
 				<p class="ybs-ys-lede"><?php echo esc_html( get_the_excerpt( $mageyabo_yacht_id ) ); ?></p>
 			<?php endif; ?>
 		</header>
