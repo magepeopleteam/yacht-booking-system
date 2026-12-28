@@ -17,7 +17,7 @@ Turn your WordPress site into a yacht and boat charter booking platform. Show yo
 
 Whether you rent out a single sailboat by the hour or run a fleet of luxury yachts with multi-day charters, the plugin gives you a complete booking engine that is simple to set up and easy for your guests to use.
 
-The free plugin includes the **full booking engine** and **four payment methods**. An optional **Pro add-on** adds branded PDF tickets and invoices, quayside check-in, an email template editor and more.
+The free plugin includes the **full booking engine** and **four payment methods**. Upgrade to [Yacht Booking System Pro](https://mage-people.com/product/yacht-booking-system-pro/) for branded PDF tickets and invoices, quayside check-in, the full booking details panel, an email template editor, the Yachtiva theme installer and more.
 
 **Yachtiva theme** – open Yacht Booking → Themes for a homepage preview, features, requirements and demo link. Yacht Booking System Pro includes the theme installer. Install Yachtiva there, then activate and manage it through WordPress Appearance → Themes. Elementor is required for editing its homepages.
 
@@ -126,14 +126,19 @@ Place the plugin anywhere on your site with simple shortcodes:
 
 Three pages – **Search Yacht**, **Yacht List** and **Booking Confirmation** – are created for you when you activate the plugin. You can rename them freely.
 
-= Yacht Booking System Pro (optional add-on) =
+= Yacht Booking System Pro =
 
-Want to go further? **Yacht Booking System Pro** is a separate add-on that works alongside the free plugin and adds:
+Want to go further? Upgrade to [Yacht Booking System Pro](https://mage-people.com/product/yacht-booking-system-pro/), which runs alongside the free plugin and adds:
 
-* **Documents** – a full-detail branded PDF ticket and invoice for every booking, plus booking exports to CSV or a printable PDF report. Guests can download them from the confirmation screen and page with no login.
-* **Check-in** – board guests at the quayside by scanning or typing their ticket code, see who is aboard now, and keep a filterable boarding history.
-* **Emails** – edit the wording of every email, add new-booking alerts for your team, payment receipts and cancellation notices, and keep a log of every email sent.
-* **Coupons** – Pro's own coupon system, with the same options as the built-in one.
+* **Documents & Exports** – full-detail branded PDF charter tickets and invoices with company logo and details, itemised prices, deposit and balance, terms, and a Code 128 check-in barcode, plus booking exports to CSV or a landscape PDF report. Guests can download their ticket and invoice from the confirmation screen, confirmation page and WooCommerce thank-you page with no login.
+* **Quayside Check-in** – board guests from a tablet by scanning or typing their ticket code, see who is aboard right now, and keep a filterable boarding history (clearable by yacht or date range).
+* **Booking Details Panel** – open any booking from the Bookings list or Check-in history to view the full price breakdown, payment reference, WooCommerce order, check-in stamps, ticket and invoice downloads, and private internal notes.
+* **Email Template Editor & Log** – edit the wording of every email, add new-booking alerts for your team, payment receipts and cancellation notices, and keep a log of every email sent.
+* **Pro Coupons** – Pro's own coupon system with percentage or fixed discounts, minimum spend, usage limits, validity dates and per-yacht restrictions (replaces the built-in coupon field automatically so a booking is never discounted twice).
+* **Yachtiva Theme Installer** – install the Yachtiva theme (three editable Elementor homepage designs, fleet listings and guided demo setup) right from **Yacht Booking → Themes**.
+* **MCP Server for AI Clients** – connect AI assistants with per-client setup steps, pairing/OAuth controls and scoped permissions for yacht charter operations.
+
+[Get Yacht Booking System Pro](https://mage-people.com/product/yacht-booking-system-pro/)
 
 = Built for developers =
 
@@ -172,7 +177,7 @@ The Pro add-on uses only these public extension points, so your own add-on can d
 
 = Using Pro features =
 
-Install and activate **Yacht Booking System Pro** as well. It needs the free plugin to stay active.
+Install and activate [Yacht Booking System Pro](https://mage-people.com/product/yacht-booking-system-pro/) alongside the free plugin. It requires the free plugin (1.2.0 or newer) to stay active.
 
 == Frequently Asked Questions ==
 
@@ -298,7 +303,14 @@ Used to take payments when PayPal is enabled under **Settings → Payments**. Th
 
 = Map and marina search =
 
-The yacht editor's departure point search and map may load map data from an external mapping provider when you search for a marina or drop a pin. **[Add your map provider name, terms and privacy policy links here.]**
+The departure point map (in the yacht editor and on single yacht pages) loads map tiles from OpenStreetMap (`https://{s}.tile.openstreetmap.org`). The browser displaying the map sends its IP address and the viewed map coordinates to OpenStreetMap tile servers. The Leaflet map library ships with the plugin and is not loaded from a CDN.
+
+The yacht editor's marina and location search queries OpenStreetMap Nominatim (`https://nominatim.openstreetmap.org/search`) only when you type at least three characters into the search box.
+
+* OpenStreetMap Tile Usage Policy: https://operations.osmfoundation.org/policies/tiles/
+* Nominatim Usage Policy: https://operations.osmfoundation.org/policies/nominatim/
+* OpenStreetMap Foundation Privacy Policy: https://osmfoundation.org/wiki/Privacy_Policy
+* OpenStreetMap Foundation Terms of Use: https://osmfoundation.org/wiki/Terms_of_Use
 
 = Appneck =
 
